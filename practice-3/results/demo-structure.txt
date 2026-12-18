@@ -1,0 +1,4 @@
+obs: (28, 84, 84, 3), uint8
+actions: (28, 8), float32
+dones: (28,), float32; success: 1
+Actions range: [-1.000, 1.000]

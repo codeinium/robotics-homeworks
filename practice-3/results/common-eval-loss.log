@@ -1,0 +1,4 @@
+Loaded 200 episodes, 9079 steps from dataset/eval
+dataset/eval: 200 episodes, 9079 paired frames
+bc_1k 0.03235602615283094
+bc_10k 0.01912132350557392

@@ -1,0 +1,4 @@
+dataset,episodes,frames,avg_frames,fps,version
+train_1k,1000,44699,44.699,20,v3.0
+train_10k,10000,456149,45.6149,20,v3.0
+eval,200,9079,45.395,20,v3.0

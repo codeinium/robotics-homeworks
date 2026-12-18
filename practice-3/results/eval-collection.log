@@ -1,0 +1,4 @@
+[collect_data] Checkpoint: checkpoints/rl_expert.pt | format: lerobot | seed: 100 | device: cpu
+[collect_data] Episode 100/200 saved | attempts: 101 | SR: 99.0% | avg_len: 42
+[collect_data] Episode 200/200 saved | attempts: 204 | SR: 98.0% | avg_len: 45
+[collect_data] Done. Saved 200 episodes (lerobot) to dataset/eval/ за 189s

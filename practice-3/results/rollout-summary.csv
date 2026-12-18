@@ -1,0 +1,4 @@
+model,episodes,successes,sr,cube_not_lifted,cube_dropped,target_not_reached
+rl-expert,50,48,0.96,1,1,0
+bc-1k,50,27,0.54,5,18,0
+bc-10k,50,44,0.88,0,3,3

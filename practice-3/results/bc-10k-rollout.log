@@ -1,0 +1,51 @@
+bc-10k 1/50: success, 53 steps | SR 1/1
+bc-10k 2/50: success, 102 steps | SR 2/2
+bc-10k 3/50: success, 32 steps | SR 3/3
+bc-10k 4/50: success, 109 steps | SR 4/4
+bc-10k 5/50: success, 22 steps | SR 5/5
+bc-10k 6/50: success, 83 steps | SR 6/6
+bc-10k 7/50: success, 73 steps | SR 7/7
+bc-10k 8/50: success, 69 steps | SR 8/8
+bc-10k 9/50: success, 28 steps | SR 9/9
+bc-10k 10/50: success, 55 steps | SR 10/10
+bc-10k 11/50: success, 30 steps | SR 11/11
+bc-10k 12/50: success, 28 steps | SR 12/12
+bc-10k 13/50: success, 353 steps | SR 13/13
+bc-10k 14/50: success, 29 steps | SR 14/14
+bc-10k 15/50: success, 59 steps | SR 15/15
+bc-10k 16/50: success, 326 steps | SR 16/16
+bc-10k 17/50: success, 259 steps | SR 17/17
+bc-10k 18/50: success, 29 steps | SR 18/18
+bc-10k 19/50: success, 260 steps | SR 19/19
+bc-10k 20/50: success, 439 steps | SR 20/20
+bc-10k 21/50: success, 21 steps | SR 21/21
+bc-10k 22/50: target not reached, 600 steps | SR 21/22
+bc-10k 23/50: success, 159 steps | SR 22/23
+bc-10k 24/50: success, 187 steps | SR 23/24
+bc-10k 25/50: success, 156 steps | SR 24/25
+bc-10k 26/50: success, 26 steps | SR 25/26
+bc-10k 27/50: success, 76 steps | SR 26/27
+bc-10k 28/50: success, 25 steps | SR 27/28
+bc-10k 29/50: success, 177 steps | SR 28/29
+bc-10k 30/50: success, 27 steps | SR 29/30
+bc-10k 31/50: success, 54 steps | SR 30/31
+bc-10k 32/50: success, 109 steps | SR 31/32
+bc-10k 33/50: cube dropped after lift, 600 steps | SR 31/33
+bc-10k 34/50: success, 203 steps | SR 32/34
+bc-10k 35/50: success, 67 steps | SR 33/35
+bc-10k 36/50: success, 71 steps | SR 34/36
+bc-10k 37/50: target not reached, 600 steps | SR 34/37
+bc-10k 38/50: success, 21 steps | SR 35/38
+bc-10k 39/50: target not reached, 600 steps | SR 35/39
+bc-10k 40/50: success, 25 steps | SR 36/40
+bc-10k 41/50: success, 58 steps | SR 37/41
+bc-10k 42/50: success, 133 steps | SR 38/42
+bc-10k 43/50: success, 26 steps | SR 39/43
+bc-10k 44/50: success, 302 steps | SR 40/44
+bc-10k 45/50: cube dropped after lift, 600 steps | SR 40/45
+bc-10k 46/50: success, 172 steps | SR 41/46
+bc-10k 47/50: success, 58 steps | SR 42/47
+bc-10k 48/50: success, 29 steps | SR 43/48
+bc-10k 49/50: success, 63 steps | SR 44/49
+bc-10k 50/50: cube dropped after lift, 600 steps | SR 44/50
+Success rate: 44/50 (88.0%)

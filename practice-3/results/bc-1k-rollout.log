@@ -1,0 +1,51 @@
+bc-1k 1/50: cube dropped after lift, 600 steps | SR 0/1
+bc-1k 2/50: cube dropped after lift, 600 steps | SR 0/2
+bc-1k 3/50: cube not lifted, 600 steps | SR 0/3
+bc-1k 4/50: cube dropped after lift, 600 steps | SR 0/4
+bc-1k 5/50: success, 88 steps | SR 1/5
+bc-1k 6/50: cube dropped after lift, 600 steps | SR 1/6
+bc-1k 7/50: success, 145 steps | SR 2/7
+bc-1k 8/50: success, 54 steps | SR 3/8
+bc-1k 9/50: success, 28 steps | SR 4/9
+bc-1k 10/50: cube dropped after lift, 600 steps | SR 4/10
+bc-1k 11/50: cube dropped after lift, 600 steps | SR 4/11
+bc-1k 12/50: cube dropped after lift, 600 steps | SR 4/12
+bc-1k 13/50: cube dropped after lift, 600 steps | SR 4/13
+bc-1k 14/50: success, 92 steps | SR 5/14
+bc-1k 15/50: cube not lifted, 600 steps | SR 5/15
+bc-1k 16/50: cube not lifted, 600 steps | SR 5/16
+bc-1k 17/50: cube not lifted, 600 steps | SR 5/17
+bc-1k 18/50: success, 35 steps | SR 6/18
+bc-1k 19/50: success, 56 steps | SR 7/19
+bc-1k 20/50: cube dropped after lift, 600 steps | SR 7/20
+bc-1k 21/50: success, 22 steps | SR 8/21
+bc-1k 22/50: cube dropped after lift, 600 steps | SR 8/22
+bc-1k 23/50: success, 58 steps | SR 9/23
+bc-1k 24/50: cube dropped after lift, 600 steps | SR 9/24
+bc-1k 25/50: cube not lifted, 600 steps | SR 9/25
+bc-1k 26/50: success, 315 steps | SR 10/26
+bc-1k 27/50: cube dropped after lift, 600 steps | SR 10/27
+bc-1k 28/50: cube dropped after lift, 600 steps | SR 10/28
+bc-1k 29/50: success, 110 steps | SR 11/29
+bc-1k 30/50: success, 26 steps | SR 12/30
+bc-1k 31/50: success, 47 steps | SR 13/31
+bc-1k 32/50: cube dropped after lift, 600 steps | SR 13/32
+bc-1k 33/50: success, 398 steps | SR 14/33
+bc-1k 34/50: success, 25 steps | SR 15/34
+bc-1k 35/50: cube dropped after lift, 600 steps | SR 15/35
+bc-1k 36/50: cube dropped after lift, 600 steps | SR 15/36
+bc-1k 37/50: cube dropped after lift, 600 steps | SR 15/37
+bc-1k 38/50: success, 243 steps | SR 16/38
+bc-1k 39/50: cube dropped after lift, 600 steps | SR 16/39
+bc-1k 40/50: success, 198 steps | SR 17/40
+bc-1k 41/50: success, 324 steps | SR 18/41
+bc-1k 42/50: success, 167 steps | SR 19/42
+bc-1k 43/50: success, 26 steps | SR 20/43
+bc-1k 44/50: success, 308 steps | SR 21/44
+bc-1k 45/50: success, 157 steps | SR 22/45
+bc-1k 46/50: success, 293 steps | SR 23/46
+bc-1k 47/50: success, 90 steps | SR 24/47
+bc-1k 48/50: success, 128 steps | SR 25/48
+bc-1k 49/50: success, 73 steps | SR 26/49
+bc-1k 50/50: success, 23 steps | SR 27/50
+Success rate: 27/50 (54.0%)

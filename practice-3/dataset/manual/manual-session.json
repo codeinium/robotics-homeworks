@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "success": true,
+  "steps": 75,
+  "elapsed_seconds": 47.19304850000481,
+  "commands": [
+    {
+      "command": "move 0.375 0.135 0.55 20",
+      "start_step": 0,
+      "elapsed_seconds": 16.87
+    },
+    {
+      "command": "move 0.375 0.135 0.425 20",
+      "start_step": 20,
+      "elapsed_seconds": 25.72
+    },
+    {
+      "command": "close 12",
+      "start_step": 40,
+      "elapsed_seconds": 33.87
+    },
+    {
+      "command": "move 0.375 0.135 0.58 20",
+      "start_step": 52,
+      "elapsed_seconds": 39.99
+    },
+    {
+      "command": "move 0.446 0.03 0.55 20",
+      "start_step": 72,
+      "elapsed_seconds": 47.06
+    }
+  ]
+}

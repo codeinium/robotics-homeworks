@@ -1,0 +1,29 @@
+{
+  "source_commit": "ac5cd20a16693c60f4f2a32442ea7b2aba625b3d",
+  "source": "https://git.sourcecraft.dev/practicum/ap-physiclaai-3.git",
+  "official_artifacts_url": "https://disk.yandex.ru/d/0mJcJ3Gsg9hiwQ",
+  "official_archive_sha256": "d094e17edb9b6c887f659d94d5c36d273e7fbe9670cd5569ee73639b96372537",
+  "train_10k_zip_sha256": "d0cf2ee3922b504791cd68e3ce2f87bab835f122229a9a31b531de27eeb64d0a",
+  "files": {
+    "dataset/practice3-local-datasets.zip": {
+      "sha256": "e692a9e855e66dc6fe3931cf704a3bcf46dee8d523bcd61d2115d5fc17666017",
+      "bytes": 23316452
+    },
+    "logs/bc_1k/checkpoints/best.pt": {
+      "sha256": "f450794ff64550cd73fa0475f5e2f33ddb89f4b18af32c8a240cca9f440c88d6",
+      "bytes": 136225433
+    },
+    "logs/bc_1k/checkpoints/last.pt": {
+      "sha256": "6d0a170a7f564fc1de683cb241dcdb974a0b7277118f8515431cc2e54fe7f25e",
+      "bytes": 136225433
+    },
+    "logs/bc_10k/checkpoints/best.pt": {
+      "sha256": "7a55f66c4ba59fa4184fd22405856b642965d10dba25dd74fb65351fd64b0c60",
+      "bytes": 136224665
+    },
+    "logs/bc_10k/checkpoints/last.pt": {
+      "sha256": "7a103873174d7c695279a317481471c7aec95fc2161c24cc8efcb42398937259",
+      "bytes": 136224665
+    }
+  }
+}

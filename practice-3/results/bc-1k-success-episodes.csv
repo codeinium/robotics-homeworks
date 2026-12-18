@@ -1,0 +1,2 @@
+model,episode,seed,success,steps,diagnostic,max_cube_z,final_cube_z,target_distance
+bc-1k-success,1,511579848,1,88,success,0.5053795424946047,0.5053795424946047,0.046855844419632156

@@ -1,0 +1,3 @@
+[collect_data] Checkpoint: checkpoints/rl_expert.pt | format: npz | seed: 42 | device: cpu
+[collect_data] Episode 1/1 saved | attempts: 1 | SR: 100.0% | avg_len: 28
+[collect_data] Done. Saved 1 episodes (npz) to dataset/demo/ за 1s
